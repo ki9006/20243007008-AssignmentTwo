@@ -12,7 +12,8 @@
         android:layout_height="0dp"
         android:layout_weight="8"
         android:scaleType="centerInside"
-        android:src="@drawable/img_wackamole_banner"/>
+        android:src="@drawable/img_wackamole_banner"
+        android:contentDescription="@string/desc_banner"/>
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
@@ -24,11 +25,12 @@
             android:id="@+id/btn_play"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Play Game"
+            android:text="@string/play_game"
             android:textSize="20sp"
-            android:onClick="onClickPlay"
+            android:onClick="onClickPlayGame"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"/>
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -41,11 +43,12 @@
             android:id="@+id/btn_leaderboard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Leaderboard"
+            android:text="@string/leaderboard"
             android:textSize="20sp"
             android:onClick="onClickLeaderboard"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"/>
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
