@@ -14,12 +14,13 @@ public class MainActivity extends AppCompatActivity {
     }
 
     public void onClickPlayGame(View view) {
-        Intent intent = new Intent(this, GameActivity.class);
+        Intent intent = new Intent(MainActivity.this, GameActivity.class);
         startActivity(intent);
     }
 
     public void onClickLeaderboard(View view) {
-        Intent intent = new Intent(this, LeaderboardActivity.class);
+        Intent intent = new Intent(MainActivity.this, LeaderboardActivity.class);
         startActivity(intent);
     }
 }
+
